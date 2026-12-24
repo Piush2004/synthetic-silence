@@ -1,4 +1,4 @@
-# SyntheticSilence2.0
+# Synthetic Silence | Evidence Sufficiency & Claim Checking
 
 **Project Purpose:** Investigating whether representation-space density serves as a reliable, construction-invariant signal for evidence insufficiency.
 **Research Question:** Do density-based evidence-sufficiency signals generalize across different constructions?
