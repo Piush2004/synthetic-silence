@@ -42,4 +42,4 @@ jobs:
       - name: Check API contract, build, and run extension unit tests
         working-directory: extension
         run: npm test
-\n
+
